@@ -1,0 +1,13 @@
+# Your personal data - never commit these
+/config.yaml
+/answers.yaml
+/hr_contacts.csv
+/email_template.txt
+/data/
+*.pdf
+*.docx
+*.doc
+
+.venv/
+__pycache__/
+.pytest_cache/
