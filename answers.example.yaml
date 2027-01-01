@@ -1,0 +1,9 @@
+# Answers to recruiter questions.
+# When Auto-Apply meets a question it cannot answer, it does not guess: it skips
+# the job and adds the question here. Fill in "answer" and it retries that job.
+#
+# You can also add your own rules. "contains" matches any question with that text:
+#
+# - contains: "work from office"
+#   answer: "Yes"
+[]

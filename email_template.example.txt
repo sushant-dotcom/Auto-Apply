@@ -1,0 +1,14 @@
+Subject: Application for {job_title} - {my_name}
+
+Dear {greeting_name},
+
+{opening_line}
+
+{experience_line} My skills include {skills}.
+
+My resume is attached. I would be glad to talk whenever it suits you.
+
+Regards,
+{my_name}
+{my_phone}
+{my_email}
